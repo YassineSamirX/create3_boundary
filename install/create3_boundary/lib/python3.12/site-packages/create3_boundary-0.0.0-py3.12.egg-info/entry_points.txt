@@ -1,0 +1,3 @@
+[console_scripts]
+boundary_follower = create3_boundary.boundary_follower:main
+keyboard_listener = create3_boundary.keyboard_listener:main

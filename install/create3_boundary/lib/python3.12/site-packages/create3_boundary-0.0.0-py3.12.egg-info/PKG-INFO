@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: create3-boundary
+Version: 0.0.0
+Summary: Create3 adaptation of the TP2 interruptible boundary-following behavior.
+Maintainer: yassine
+Maintainer-email: yassine@example.com
+License: Apache-2.0
+Provides-Extra: test

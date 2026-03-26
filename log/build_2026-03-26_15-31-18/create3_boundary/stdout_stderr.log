@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/create3_boundary/create3_boundary.egg-info
+writing ../../build/create3_boundary/create3_boundary.egg-info/PKG-INFO
+writing dependency_links to ../../build/create3_boundary/create3_boundary.egg-info/dependency_links.txt
+writing entry points to ../../build/create3_boundary/create3_boundary.egg-info/entry_points.txt
+writing requirements to ../../build/create3_boundary/create3_boundary.egg-info/requires.txt
+writing top-level names to ../../build/create3_boundary/create3_boundary.egg-info/top_level.txt
+writing manifest file '../../build/create3_boundary/create3_boundary.egg-info/SOURCES.txt'
+reading manifest file '../../build/create3_boundary/create3_boundary.egg-info/SOURCES.txt'
+writing manifest file '../../build/create3_boundary/create3_boundary.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build
+creating /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib
+creating /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary
+copying create3_boundary/boundary_follower.py -> /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary
+copying create3_boundary/keyboard_listener.py -> /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary
+copying create3_boundary/__init__.py -> /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary
+running install
+running install_lib
+creating /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary
+copying /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary/boundary_follower.py -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary
+copying /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary/keyboard_listener.py -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary
+copying /home/yassine/robotics/CREATE3_TP2/build/create3_boundary/build/lib/create3_boundary/__init__.py -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary
+byte-compiling /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary/boundary_follower.py to boundary_follower.cpython-312.pyc
+byte-compiling /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary/keyboard_listener.py to keyboard_listener.cpython-312.pyc
+byte-compiling /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/ament_index
+creating /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/ament_index/resource_index
+creating /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/ament_index/resource_index/packages
+copying resource/create3_boundary -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/ament_index/resource_index/packages
+copying package.xml -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/create3_boundary
+creating /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/create3_boundary/launch
+copying launch/create3_boundary.launch.py -> /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/share/create3_boundary/launch
+running install_egg_info
+Copying ../../build/create3_boundary/create3_boundary.egg-info to /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/python3.12/site-packages/create3_boundary-0.0.0-py3.12.egg-info
+running install_scripts
+Installing boundary_follower script to /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/create3_boundary
+Installing keyboard_listener script to /home/yassine/robotics/CREATE3_TP2/install/create3_boundary/lib/create3_boundary
+writing list of installed files to '/home/yassine/robotics/CREATE3_TP2/build/create3_boundary/install.log'
